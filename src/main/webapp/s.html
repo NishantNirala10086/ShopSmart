@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Signup</title>
+<style>
+body{font-family:Arial;background:linear-gradient(120deg,#ff7eb3,#ff758c);display:flex;justify-content:center;align-items:center;height:100vh;margin:0;}
+.box{background:white;padding:30px;border-radius:10px;width:300px;}
+input{width:100%;padding:10px;margin:8px 0;}
+button{width:100%;padding:10px;background:#ff758c;color:white;border:none;}
+a{text-decoration:none;}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>Signup</h2>
+<form action="AuthServlet" method="post">
+    <input type="hidden" name="action" value="signup">
+    <input type="text" name="name" placeholder="Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <input type="password" name="confirm" placeholder="Confirm Password" required>
+    <button type="submit">Signup</button>
+</form>
+<p>Already have account? <a href="l.html">Login</a></p>
+</div>
+</body>
+</html>

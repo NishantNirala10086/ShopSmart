@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<style>
+body{font-family:Arial;background:linear-gradient(120deg,#4facfe,#00f2fe);display:flex;justify-content:center;align-items:center;height:100vh;margin:0;}
+.box{background:white;padding:30px;border-radius:10px;width:300px;}
+input{width:100%;padding:10px;margin:8px 0;}
+button{width:100%;padding:10px;background:#4facfe;color:white;border:none;}
+a{text-decoration:none;}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>Login</h2>
+<form action="AuthServlet" method="post">
+    <input type="hidden" name="action" value="login">
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+    <button type="submit">Login</button>
+</form>
+<p>New user? <a href="s.html">Signup</a></p>
+</div>
+</body>
+</html>
